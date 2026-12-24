@@ -1,0 +1,23 @@
+{
+  "name": "chatterly_backend",
+  "version": "1.0.0",
+  "description": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "google-auth-library": "^11.4.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6",
+    "nodemon": "^3.1.14",
+    "socket.io": "^4.8.4"
+  }
+}
