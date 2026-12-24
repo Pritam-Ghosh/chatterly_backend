@@ -130,6 +130,7 @@ const handleProfile = async (req, resp) => {
 
     }
 }
+
 const handleGetAllUser = async (req, resp) => {
     try {
 
@@ -154,5 +155,6 @@ module.exports = {
     handleCreateUser,
     handleGetAllUser,
     handleLogin,
-    handleProfile
+    handleProfile,
+    handleGoogleLogin
 }
